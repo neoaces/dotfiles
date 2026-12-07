@@ -1,0 +1,39 @@
+// Front PDF Expert window: title, page label, selected text (via Edit > Copy, clipboard restored).
+ObjC.import('AppKit');
+function run() {
+  const se = Application('System Events');
+  const p = se.processes['PDF Expert'];
+  const w = p.windows[0];
+  const title = w.name();
+  let page = null;
+  const walk = (e, d) => {
+    if (page || d > 6) return;
+    let ks; try { ks = e.uiElements(); } catch { return; }
+    for (const k of ks) {
+      try { if (k.role() === 'AXStaticText') { const v = k.name(); if (/ of \d+$/.test(v)) { page = v; return; } } } catch { /* element vanished */ }
+      walk(k, d + 1);
+    }
+  };
+  walk(w, 0);
+  // Save every clipboard item/type so rich content survives.
+  const pb = $.NSPasteboard.generalPasteboard;
+  const saved = [];
+  const items = pb.pasteboardItems;
+  for (let i = 0; i < items.count; i++) {
+    const it = items.objectAtIndex(i), types = it.types, d = {};
+    for (let j = 0; j < types.count; j++) { const t = types.objectAtIndex(j); const v = it.dataForType(t); if (v) d[t.js] = v; }
+    saved.push(d);
+  }
+  const before = pb.changeCount;
+  let text = '';
+  try {
+    p.menuBars[0].menus['Edit'].menuItems['Copy'].click();
+    for (let i = 0; i < 20 && pb.changeCount === before; i++) delay(0.05);
+    if (pb.changeCount !== before) text = pb.stringForType($.NSPasteboardTypeString).js || '';
+  } finally {
+    pb.clearContents;
+    const objs = saved.map(d => { const it = $.NSPasteboardItem.alloc.init; for (const t in d) it.setDataForType(d[t], t); return it; });
+    if (objs.length) pb.writeObjects($(objs));
+  }
+  return JSON.stringify({ title, page, selection: text });
+}

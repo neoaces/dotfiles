@@ -33,6 +33,23 @@
           ]
         }
       ]
+    },
+    {
+      "host": "sdl0-robot-adam",
+      "username": "neoaces",
+      "args": [],
+      "projects": [
+        {
+          "paths": [
+            "/home/neoaces"
+          ]
+        },
+        {
+          "paths": [
+            "/home/neoaces/Development/chemdroid/real-robot/src/chemdroid_real_robot/powder_weighing"
+          ]
+        }
+      ]
     }
   ],
   "icon_theme": "Zed (Default)",

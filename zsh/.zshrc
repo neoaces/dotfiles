@@ -41,6 +41,8 @@ alias acsh="clear; ssh -t anzlechavez@sdl0-robot-serpens 'tmux new -A -s rr -c ~
 alias adsh="clear; ssh -t neoaces@sdl0-robot-adam 'tmux new -A -s rr -c ~/Development/chemdroid/real-robot'"
 alias accsh="clear; ssh -t anzlechavez@sdl0-robot-serpens 'tmux -CC new -A -s rr -c ~/Development/chemdroid/real-robot'"
 alias acssh="clear; ssh anzlechavez@sdl0-robot-serpens"
+# Home PC; xterm-ghostty terminfo installed there via `infocmp -x xterm-ghostty | ssh neoaces@neowin tic -x -`
+alias nwsh="clear; ssh -t neoaces@neowin"
 # Tailscale SSH skips PAM, so hop to OpenSSH on localhost: rtprio 50 + memlock for dsh.sh
 unalias pwsh pdsh 2>/dev/null
 pwsh() { clear; ssh -t anzlechavez@sdl0-robot-serpens "ssh -t localhost 'cd ~/Development/chemdroid/real-robot/src/chemdroid_real_robot/powder_weighing && exec \$SHELL -l'"; }
@@ -100,3 +102,18 @@ autoload -Uz compinit && compinit -d ~/.cache/zcompdump
 
 # Powder colours for the line editor, completion, ls/grep and plugins — keep last
 source $ZDOTDIR/powder.zsh
+
+# bun
+export BUN_INSTALL="$HOME/.bun"
+export PATH="$BUN_INSTALL/bin:$PATH"
+
+# bun completions
+[ -s "/Users/neoaces/.bun/_bun" ] && source "/Users/neoaces/.bun/_bun"
+
+# pnpm
+export PNPM_HOME='/Users/neoaces/Library/pnpm'
+case ":$PATH:" in
+  ":$PNPM_HOME/bin:"*) ;;
+  *) export PATH="$PNPM_HOME/bin:$PATH" ;;
+esac
+# pnpm end

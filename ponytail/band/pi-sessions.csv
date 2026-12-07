@@ -181,3 +181,21 @@ key,started,project,name,cost_usd,turns,agent_minutes,tokens_total,tokens_output
 01a20e99-1795541240604,2026-11-24 12:27,real-robot,lets implement a couple dashboard changes:,2.22,2,20.0,5556894,27890,,0,0,0,11 passed,,claude-opus-5-5
 >>>>>>> Stashed changes
 01a20eb1-1795542811992,2026-11-24 12:53,dotfiles,make me pdsh which does the same thing as pwsh as adsh did t,0.17,2,2.5,209450,2291,,0,0,0,,,claude-opus-5-5
+01a2139d-1795625393293,2026-11-25 11:49,dotfiles,fix that invalid settings file,0.06,1,0.3,19820,1117,,0,0,0,,,claude-opus-5-5
+01a2139d-1795625440603,2026-11-25 11:50,dotfiles,i want to find a way for me to integrate pdf expert with cla,1.23,2,5.6,1872687,21838,,0,0,0,,,claude-opus-5-5
+01a213a8-1795626139031,2026-11-25 12:02,neoaces,what does KL divergence mean?,0.71,13,2.5,1185718,8477,,0,0,0,,,claude-opus-5-5
+01a2162b-1795668298862,2026-11-25 23:44,dotfiles,ssh neoaces@neowin,0.21,1,0.6,173545,2142,,0,0,0,,,claude-opus-5-5
+01a2162d-1795668390775,2026-11-25 23:46,neoaces,ssh neoaces@neowin,0.32,2,1.2,353009,4819,,0,0,0,,,claude-opus-5-5
+01a21896-1795708864989,2026-11-26 11:01,neoaces,what is making my laptop warm,0.17,2,0.5,113392,1712,,0,0,0,,,claude-opus-5-5
+01a218ad-1795710362294,2026-11-26 11:26,neoaces,is there a way for me to look through the live memory of a g,0.13,1,0.3,22540,1156,,0,0,0,,,claude-opus-5-5
+01a21ade-1795747090579,2026-11-26 21:38,neoaces,"Diagnose my Wi-Fi and home network, identify the real bottle",0.54,1,5.4,649188,10017,,0,0,0,,,claude-opus-5-5
+01a22ddb-1796065679468,2026-11-30 14:07,VST3,can you turn the serum 2 vst3 folder into the proper vst3 fi,0.15,1,0.3,93123,839,,0,0,0,,,claude-opus-5-5
+01a23a09-1796270054687,2026-12-02 22:54,real-robot,"read through the memory in the ~/Soulseek Downloads folder, ",0.31,2,0.7,385334,1969,,0,0,0,,,claude-opus-5-5
+01a23a0b-1796270171691,2026-12-02 22:56,NEORACK ☆,look at the naming for all the folders and songs and match t,1.08,5,2.0,949512,8090,,0,0,0,,,claude-opus-5-5
+01a23cf4-1796318980031,2026-12-03 12:29,neoaces,i am trying to get connected to the bluetooth of my brother ,4.48,16,24.6,9372934,56376,,0,0,0,,,claude-opus-5-5
+01a23dd4-1796333657172,2026-12-03 16:34,neoaces,add the bun install to path i cant use it,0.07,1,0.4,143444,1431,,0,0,0,,,claude-opus-5-5
+01a23de3-1796334628618,2026-12-03 16:50,neoaces,can you set up mellum with runai so that i can run it in pi?,0.32,2,1.4,397839,3641,,0,0,0,,,claude-opus-5-5
+01a2473f-1796491681114,2026-12-05 12:28,NEORACK ☆,is there any memory in this folder,0.00,2,0.0,0,0,,0,0,0,,,claude-opus-5-5
+01a24746-1796492113635,2026-12-05 12:35,NEORACK ☆,do you have any memory of this folder,0.43,3,1.0,421135,4925,,0,0,0,,,claude-opus-5-5
+01a2476c-1796494628653,2026-12-05 13:17,NEORACK ☆,look in memory and rename all the new files with the naming ,0.44,2,0.9,367787,3698,,0,0,0,,,claude-opus-5-5
+01a25215-1796673493371,2026-12-07 14:58,dotfiles,can you fix it,0.20,2,0.6,192198,1890,,0,0,0,,,claude-opus-5-5

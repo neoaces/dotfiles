@@ -139,3 +139,5 @@ google() {
 
 # Old dotfiles layout (repo at ~/dotfiles/config) — `sink` migrates it to ~/dotfiles
 [ -d "$HOME/dotfiles/config/.git" ] && echo "dotfiles: old ~/dotfiles/config layout detected — run 'sink' to migrate to ~/dotfiles"
+
+export PLANNOTATOR_ALLOWED_HOSTS=sdl0-robot-adam.tail6a1dd7.ts.net

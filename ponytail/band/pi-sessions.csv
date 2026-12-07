@@ -180,6 +180,7 @@ key,started,project,name,cost_usd,turns,agent_minutes,tokens_total,tokens_output
 01a20e93-1795540883932,2026-11-24 12:21,real-robot,read through the code in powder_weighing and make a memory f,0.59,1,3.6,723866,8143,,0,0,0,passed,,claude-opus-5-5
 01a20e99-1795541240604,2026-11-24 12:27,real-robot,lets implement a couple dashboard changes:,2.22,2,20.0,5556894,27890,,0,0,0,11 passed,,claude-opus-5-5
 >>>>>>> Stashed changes
+<<<<<<< Updated upstream
 01a20eb1-1795542811992,2026-11-24 12:53,dotfiles,make me pdsh which does the same thing as pwsh as adsh did t,0.17,2,2.5,209450,2291,,0,0,0,,,claude-opus-5-5
 01a2139d-1795625393293,2026-11-25 11:49,dotfiles,fix that invalid settings file,0.06,1,0.3,19820,1117,,0,0,0,,,claude-opus-5-5
 01a2139d-1795625440603,2026-11-25 11:50,dotfiles,i want to find a way for me to integrate pdf expert with cla,1.23,2,5.6,1872687,21838,,0,0,0,,,claude-opus-5-5
@@ -199,3 +200,45 @@ key,started,project,name,cost_usd,turns,agent_minutes,tokens_total,tokens_output
 01a24746-1796492113635,2026-12-05 12:35,NEORACK ☆,do you have any memory of this folder,0.43,3,1.0,421135,4925,,0,0,0,,,claude-opus-5-5
 01a2476c-1796494628653,2026-12-05 13:17,NEORACK ☆,look in memory and rename all the new files with the naming ,0.44,2,0.9,367787,3698,,0,0,0,,,claude-opus-5-5
 01a25215-1796673493371,2026-12-07 14:58,dotfiles,can you fix it,0.20,2,0.6,192198,1890,,0,0,0,,,claude-opus-5-5
+=======
+01a20eb1-1795542811992,2026-11-24 12:53,dotfiles,make me pdsh which does the same thing as pwsh as adsh did t,0.25,3,3.2,368636,4316,,0,0,0,,,claude-opus-5-5
+01a20eb6-1795543182942,2026-11-24 12:59,dotfiles,can you figure out how to fix dsh.sh so it will serve on ada,0.11,1,0.4,66778,2195,,0,0,0,,,claude-opus-5-5
+01a20eb9-1795543369792,2026-11-24 13:02,dotfiles,make it so i can pass in the scroll from my macs ghostty int,0.03,1,0.3,26354,824,,0,0,0,,,claude-opus-5-5
+01a20ebb-1795543504036,2026-11-24 13:05,real-robot,can you fix the invalid settings,0.21,2,1.1,223658,2446,,0,0,0,passed,,claude-opus-5-5
+01a20ebd-1795543606564,2026-11-24 13:06,real-robot,can you figure out why i can't start the dashboard,0.38,2,0.9,428081,3637,,0,0,0,,,claude-opus-5-5
+01a20eca-1795544483974,2026-11-24 13:21,real-robot,"run dsh.sh, ensure that it can run fully without any errors",0.34,1,1.2,307048,2866,,0,0,0,,,claude-opus-5-5
+01a20ec0-1795543817246,2026-11-24 13:10,real-robot,"while i am waiting on the command to update zed, can you hoo",7.88,14,38.8,22324972,74905,,0,0,0,stale,,claude-opus-5-5
+01a20f01-1795548078404,2026-11-24 14:21,real-robot,the runs folder is now relocated to inside the powder_weighi,3.23,6,26.7,7269142,39886,,0,0,0,2010 passed,,claude-opus-5-5
+01a21356-1795620735701,2026-11-25 10:32,real-robot,make me a skill that will just commit and push all the new r,0.22,1,0.6,199285,2300,,0,0,0,,,claude-opus-5-5
+01a2135b-1795621122619,2026-11-25 10:38,dotfiles,add this as a skill as well,0.04,1,0.0,21987,4,,0,0,0,,,claude-opus-5-5
+01a2135c-1795621132365,2026-11-25 10:38,dotfiles,---,0.08,1,0.5,76127,2262,,0,0,0,,,claude-opus-5-5
+01a20f25-1795550431002,2026-11-24 15:00,real-robot,just in terms of running the shape function on the ur5 vs th,17.38,21,69.9,47624727,162331,,0,0,0,passed,,claude-opus-5-5
+01a2135d-1795621236142,2026-11-25 10:40,dotfiles,what are all my skills?,0.06,1,0.2,45185,590,,0,0,0,,,claude-opus-5-5
+01a2135e-1795621316400,2026-11-25 10:41,real-robot,can you fix the skill warning,0.57,3,13.3,852222,4694,,0,0,0,passed,,claude-opus-5-5
+01a2136e-1795622313594,2026-11-25 10:58,real-robot,go through the powder_weighing tests. i think that it is tak,9.59,6,66.3,26925415,133245,,0,0,0,132 passed,ultra,claude-opus-5-5
+01a213db-1795629500281,2026-11-25 12:58,real-robot,we need to make large changes to the RL behaviour as of righ,9.21,5,26.1,20364748,85635,,0,0,0,2030 passed,,claude-opus-5-5
+01a2147f-1795640198614,2026-11-25 15:56,real-robot,"in the arms tab, beside the angle, can you show the change i",9.97,11,28.3,31096803,88974,,0,0,0,2037 passed,,claude-opus-5-5
+01a215c4-1795661501934,2026-11-25 21:51,real-robot,what is the neural network architecture used by the actor an,0.25,1,0.4,259293,2370,,0,0,0,,,claude-opus-5-5
+01a21856-1795704635626,2026-11-26 09:50,real-robot,lets remove the stray folders runs at the base data/ folder ,0.23,2,1.1,550378,3315,,0,0,0,,,claude-opus-5-5
+01a21854-1795704550493,2026-11-26 09:49,real-robot,lets change the dispensed graph in rl > metrics > episode to,2.13,7,9.4,4976217,28647,,0,0,0,2038 passed,,claude-opus-5-5
+01a2186c-1795706063940,2026-11-26 10:14,real-robot,lets change the behaviour of the delta movement. lets cap it,2.61,5,12.9,6580959,39085,,0,0,0,2040 passed,,claude-opus-5-5
+01a218c2-1795711706147,2026-11-26 11:48,real-robot,what is the full input space for the delta angle rl,0.98,5,5.8,1510068,11503,,0,0,0,2041 passed,,claude-opus-5-5
+01a218ce-1795712496857,2026-11-26 12:01,real-robot,"for the raw mass balance graph it should be tared, the first",2.28,6,9.8,4048997,24095,,0,0,0,2042 passed,,claude-opus-5-5
+01a218f6-1795715123442,2026-11-26 12:45,real-robot,what are all the input parameters,0.01,1,0.1,38829,5,,0,0,0,,,claude-opus-5-5
+01a218f6-1795715136470,2026-11-26 12:45,real-robot,what are the input parameters for the delta rl,1.40,4,5.0,1734179,12866,,0,0,0,10 passed,,claude-opus-5-5
+01a21987-1795724663592,2026-11-26 15:24,real-robot,give me a way to select between delta and absolute graphs fo,0.71,1,4.1,1012074,7791,,0,0,0,11 passed,,claude-opus-5-5
+01a2196a-1795722723074,2026-11-26 14:52,dotfiles,install the treesitter cli,0.77,5,5.2,1243762,10904,,0,0,0,,,claude-opus-5-5
+01a2198d-1795725018530,2026-11-26 15:30,real-robot,"mathematically, would adding the initial mass of the spatula",5.71,14,15.5,11197633,43424,,0,0,0,2043 passed,,claude-opus-5-5
+01a21ea5-1795810504249,2026-11-27 15:15,real-robot,"why is the new agent not exploring anymore, its so early in ",0.26,1,1.3,459084,5130,,0,0,0,,,claude-opus-5-5
+01a21e90-1795809123811,2026-11-27 14:52,real-robot,lets gather a nice chart of the data from the the successful,3.54,7,7.0,5561073,31277,,0,0,0,,,claude-opus-5-5
+01a22d86-1796060097643,2026-11-30 12:34,real-robot,move child_process.py into common/,0.25,2,2.5,394355,3119,,0,0,0,1051 passed,,claude-opus-5-5
+01a22d8b-1796060459788,2026-11-30 12:40,real-robot,"look through all the tests for powder_weighing, ensure that ",0.70,4,5.1,1311808,8348,,0,0,0,2056 passed,ultra,claude-opus-5-5
+01a22d9e-1796061671321,2026-11-30 13:01,real-robot,can you figure out why the balance isnt connecting,0.49,2,1.7,678334,4407,,0,0,0,2056 passed,,claude-opus-5-5
+01a22da5-1796062145011,2026-11-30 13:09,real-robot,motion error: refused: torque shape cut short: the loop stal,5.09,9,18.8,10883550,58201,,0,0,0,2064 passed,,claude-opus-5-5
+01a22dac-1796062633245,2026-11-30 13:17,real-robot,look at the recent shaping runs. refit any parameters and ad,17.24,12,39.4,36667545,142718,,0,0,0,2072 passed,,claude-opus-5-5
+01a23cad-1796314351080,2026-12-03 11:12,real-robot,move me onto a new branch called vial_identification and pus,0.13,1,0.2,48342,335,,0,0,0,,,claude-opus-5-5
+01a23cc2-1796315739049,2026-12-03 11:35,neoaces,install obsidian on this computer,0.15,1,1.1,91796,916,,0,0,0,,,claude-opus-5-5
+01a23cb8-1796315079610,2026-12-03 11:24,real-robot,"in the scripts folder, i want a new standalone python script",4.23,14,13.3,5229325,39852,,0,0,0,,,claude-opus-5-5
+01a2516f-1796662586662,2026-12-07 11:56,real-robot,what is the change to teleop,2.13,16,11.0,2206126,21768,,0,0,0,,,claude-opus-5-5
+01a25214-1796673403219,2026-12-07 14:56,dotfiles,remove yolomode from the permission config to remove the war,0.08,1,0.2,92237,523,,0,0,0,,,claude-opus-5-5
+>>>>>>> Stashed changes

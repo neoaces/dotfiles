@@ -1,11 +1,11 @@
 ---
 name: pdf-expert
-description: Read along with the PDF open in PDF Expert. Parses the document up front, then answers each prompt using the current text selection or most recent highlights. Use for /skill:pdf-expert, "read my pdf", "what I've highlighted", "explain this selection".
+description: Read along with the PDF open in PDF Expert or Preview. Parses the document up front, then answers each prompt using the current text selection or most recent highlights. Use for /skill:pdf-expert, "read my pdf", "what I've highlighted", "explain this selection".
 ---
 
-# PDF Expert reading session
+# PDF reading session (PDF Expert or Preview)
 
-Requires the `pdf_expert` tool (extension `pdf-expert`).
+Requires the `pdf_expert` tool (extension `pdf-expert`). It reads whichever of PDF Expert / Preview is frontmost (else the running one) and reports it as `app`.
 
 ## On invocation: parse the document
 
@@ -35,5 +35,5 @@ Answer from the parsed text, citing page numbers when useful. Mention which sele
 ## Pitfalls
 
 - Selected text from PDFs can interleave figure labels; read through the noise using the parsed text.
-- Highlights are read from the saved file; a just-made highlight may be missing until PDF Expert saves.
-- If the open file changed (different `file` from the tool), re-parse before answering.
+- Highlights are read from the saved file; a just-made highlight may be missing until the app saves (Preview: ⌘S).
+- If the open file or `app` changed (different `file` from the tool), re-parse before answering.

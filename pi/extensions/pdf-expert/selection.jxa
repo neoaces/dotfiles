@@ -1,11 +1,14 @@
-// Front PDF Expert window: title, page label, selected text (via Edit > Copy, clipboard restored).
+// Front window of argv[0] (PDF Expert or Preview): title, page label, selected text (via Edit > Copy, clipboard restored).
 ObjC.import('AppKit');
-function run() {
+function run(argv) {
   const se = Application('System Events');
-  const p = se.processes['PDF Expert'];
+  const p = se.processes[argv[0] || 'PDF Expert'];
   const w = p.windows[0];
-  const title = w.name();
+  let title = w.name();
   let page = null;
+  // Preview titles look like "file.pdf – Page 3 of 10".
+  const m = title.match(/^(.*) – Page (.+ of \d+)$/);
+  if (m) { title = m[1]; page = m[2]; }
   const walk = (e, d) => {
     if (page || d > 6) return;
     let ks; try { ks = e.uiElements(); } catch { return; }

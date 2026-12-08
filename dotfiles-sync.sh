@@ -244,14 +244,35 @@ cmd_init() {
   c_green "Init complete."
 }
 
+# Merge driver so pi's per-machine changelog versions don't conflict
+cmd_gitcfg() {
+  git -C "$DOTFILES_DIR" config merge.pi-settings.name "pi settings.json"
+  git -C "$DOTFILES_DIR" config merge.pi-settings.driver "\"$DOTFILES_DIR/pi/merge-settings.sh\" %O %A %B"
+}
+
+# Fail if there are unmerged files or conflict markers in changed files
+check_conflicts() {
+  local files
+  files="$(cd "$DOTFILES_DIR" && { git diff --name-only --diff-filter=U
+    git diff --name-only HEAD | xargs -r -d '\n' grep -lE '^(<<<<<<<|>>>>>>>) ' 2>/dev/null; } | sort -u)"
+  if [[ -n "$files" ]]; then
+    c_red "Conflicts in:"; sed 's/^/  /' <<<"$files"
+    c_red "Resolve them, then 'git stash drop' if the autostash was kept."
+    return 1
+  fi
+}
+
 cmd_pull() {
+  cmd_gitcfg
   git -C "$DOTFILES_DIR" pull --rebase --autostash origin "$(current_branch)"
+  check_conflicts
 }
 
 cmd_push() {
   local msg="${1:-update: $(date '+%Y-%m-%d %H:%M')}"
   (
     cd "$DOTFILES_DIR"
+    check_conflicts
     if [[ -n "$(git status --porcelain)" ]]; then
       git add -A
       git commit -m "$msg"

@@ -243,10 +243,18 @@ key,started,project,name,cost_usd,turns,agent_minutes,tokens_total,tokens_output
 01a2516f-1796662586662,2026-12-07 11:56,real-robot,what is the change to teleop,2.13,16,11.0,2206126,21768,,0,0,0,,,claude-opus-5-5
 01a25214-1796673403219,2026-12-07 14:56,dotfiles,remove yolomode from the permission config to remove the war,0.08,1,0.2,92237,523,,0,0,0,,,claude-opus-5-5
 >>>>>>> Stashed changes
+<<<<<<< Updated upstream
 =======
 01a25255-1796677662250,2026-12-07 16:07,Documents,,0.11,1,0.1,22204,51,,0,0,0,,,claude-opus-5-5
 01a25256-1796677717266,2026-12-07 16:08,Documents,can you extend the pdf-expert skill to do the same in previe,0.21,1,1.4,291269,5078,,0,0,0,,,claude-opus-5-5
 01a25257-1796677821161,2026-12-07 16:10,Documents,"can you see what is selected now, something should be select",0.27,5,1.0,311482,2793,,0,0,0,,,claude-opus-5-5
 01a2528b-1796681218644,2026-12-07 17:06,neocmc,testing,0.12,3,1.0,73424,401,,0,0,0,,,qwen3.5:9b
 01a25293-1796681738995,2026-12-07 17:15,neocmc,hi,0.00,2,1.0,36150,696,,0,0,0,,,qwen3.5:9b
+>>>>>>> Stashed changes
+=======
+01a25214-1796673394333,2026-12-07 14:56,real-robot,give me the option to run the vial identification script wit,0.87,7,6.3,1178840,8923,,0,0,0,,,claude-opus-5-5
+01a25239-1796675830654,2026-12-07 15:37,dotfiles,fix the pi settings warning  Warning: Invalid settings file ,0.05,1,0.3,21746,939,,0,0,0,,,claude-opus-5-5
+01a25239-1796675860470,2026-12-07 15:37,real-robot,remove the flickering of the vial identification completely.,4.94,6,38.1,13115393,72736,,0,0,0,2 passed,,claude-opus-5-5
+01a25266-1796678769006,2026-12-07 16:26,real-robot,without losing any functionality or removing any of the opti,1.42,8,5.3,2144110,30698,,0,0,0,2 passed,ultra,claude-opus-5-5
+01a25672-1796746656871,2026-12-08 11:17,real-robot,where is my ollama toggle extension,0.13,1,0.3,48175,390,,0,0,0,,,claude-opus-5-5
 >>>>>>> Stashed changes

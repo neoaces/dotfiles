@@ -26,6 +26,7 @@
     "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0",
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
     "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "42.2.1",
     "{\"source\":\"npm:pi-lens\",\"scope\":\"user\"}": "4.5.2",
 =======
@@ -35,6 +36,10 @@
 =======
     "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "46.1.1",
     "{\"source\":\"npm:pi-lens\",\"scope\":\"user\"}": "4.6.0",
+>>>>>>> Stashed changes
+=======
+    "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "46.1.1",
+    "{\"source\":\"npm:pi-lens\",\"scope\":\"user\"}": "4.5.3",
 >>>>>>> Stashed changes
     "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0"
   },

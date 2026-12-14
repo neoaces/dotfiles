@@ -14,3 +14,6 @@ select = "underline"
 
 [editor.indent-guides]
 render = true
+
+[editor.file-picker]
+hidden = false

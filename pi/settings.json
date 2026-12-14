@@ -20,7 +20,8 @@
     "npm:pi-lens",
     "npm:pi-btw",
     "npm:pi-subagents",
-    "npm:pi-hermes-memory"
+    "npm:pi-hermes-memory",
+    "git:github.com/PurpleMyst/pi-repo-map"
   ],
   "extensionChangelogVersions": {
     "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0",

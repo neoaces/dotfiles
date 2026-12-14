@@ -1,0 +1,1025 @@
+./compile.sh
+sink
+./compile.sh
+./compile.sh
+git stauts
+git status
+git add -A
+git commit -m "Helper script to check errors"
+./compile.sh
+./compile.sh
+./compile.sh
+git add -A
+git commit -m "Moved shared python files to common/"
+git status
+git status
+claude
+git status
+git diff
+git diff CLAUDE.md
+git status
+git diff docs/api-layout.md
+git add -A
+git commit -m "Unified build script"
+claude
+./compile.sh
+clear
+git add -A | git commit -m "Removed __init__.py"
+ls
+git status
+git add -a
+git add -A ; git commit -m "Removed __init__.py"
+claude
+tree
+brew install tree
+tree
+acsh
+exit
+cd ~/Development/contexts
+ls
+claude
+claude
+\:q
+claude
+sink
+brew install ripgrep
+git status
+nvim
+tmux attach
+link
+lynk
+linc
+~/dotfiles/dotfiles-sync.sh link
+clob
+cldot
+sknk
+sink
+srs
+lynk
+cldot
+sink
+git rm --cached .claude/worktrees/bashrc-lynk
+sink
+cldot
+sink
+cldot
+\:q
+exit
+cdot
+claude
+cdob
+claude
+cdob
+srs
+cdob
+clob
+claude
+ls
+cd plugins
+ls
+cd ..
+ls -la
+claude
+tmux
+exit
+acsh
+claude
+cldot
+claude
+cdpw
+git diff
+git status
+git diff dashboard/app.py
+git diff arm_monitor.py
+git diff dashboard/arm_monitor.py
+git status
+git diff dashboard/motion/worker.py
+git add -A
+git commit -m "Docs changes and renamed singularity warning"
+ls
+git status
+claude
+J=~/.claude/projects/-Users-neoaces-Development-chemdroid-real-robot-src-chemdroid-real-robot-powder-weighing/9ef6307c-1257-41c4-b775-f35ca723e2c4/subagents/workflows/wf_82a2a426-0e3/journal.jsonl\
+while true; do clear; grep -o '"label":"[^"]*","phase":"[^"]*"' "$J"; echo "finished: $(grep -c '"type":"result"' "$J") of 9"; sleep 10; done
+J=~/.claude/projects/-Users-neoaces-Development-chemdroid-real-robot-src-chemdroid-real-robot-powder-weighing/9ef6307c-1257-41c4-b775-f35ca723e2c4/subagents/workflows/wf_82a2a426-0e3/journal.jsonl\
+while true; do clear; grep -o '"label":"[^"]*","phase":"[^"]*"' "$J"; echo "finished: $(grep -c '"type":"result"' "$J") of 9"; sleep 10; done
+claude
+ls
+ghostty
+ls
+cd Development/chemdroid
+ls
+cd real-robot
+git status
+git status
+pkill Contexts.app
+ls
+cd ~/Contexts
+ls
+cd ../Development
+ls
+cd contexts
+ls
+cd build
+ls
+open Contexts.app
+claude
+git status
+git fetch
+git status
+git pull
+git config pull.rebase false
+git pull
+git status
+git push
+git status
+nvim
+clnv
+sink
+srs
+clnv
+claude
+clnv
+clnv
+nvim
+\:q
+nvim .
+nvim
+nvim
+cat dsh.sh
+touch __init__.py
+ls
+git status
+git diff CHANGELOG.md
+git add CHANGELOG.md dsh.sh
+git commit -m "Added docs-only mode"
+git add -A
+git commit
+git diff dashboard/README.md
+claude
+cdpw
+claude
+\:q
+nvim
+claude
+nvoim
+nvim
+claude
+nvim
+obsidian
+srs
+nvim
+nvm
+nvim
+nvim
+nvim
+nvim
+nvim
+nvim
+nvim
+nvim
+nvim
+nvim
+nvim
+nvim
+nvim
+claude
+brew update
+brew upgrade
+ls
+acsh
+/Volumes/Rectangle\ Pro\ 3.97/Open\ Gatekeeper\ friendly ; exit;
+/Volumes/Rectangle\ Pro\ 3.97/Open\ Gatekeeper\ friendly ; exit;
+claude
+cdot
+claude
+cd ~/Development
+ls
+cd contexts
+claude
+claude
+sudo powermetrics --samplers smc |grep -i "CPU die temperature"
+clobs
+clob
+acsh
+claude
+claer
+acsh
+acsh
+cdrr
+claude
+acsh
+claude
+claude plugin install figma@claude-plugins-official
+claude
+achs
+achs
+acsh
+cdrr
+git fetch
+ls
+git status
+git pull
+git status
+git push
+git status
+git status
+acsh
+acsh
+acsh
+acsh
+acsh
+claude
+cd Documents
+claude
+claude
+claude --chrome --resum,e
+claude --chrome --resume
+claude --chrome --resume
+claude --chrome
+claude --chrome
+sink
+srs
+pwsh
+type pwsh
+pwsh
+pwsh
+type pwsh
+zrc
+ls
+link
+lynk
+sink
+lynk
+echo $0
+echo ZDOTDIR
+echo $ZDOTDIR
+type pwsh
+sink
+type pwsh
+pwsh
+claude
+sink
+pwsh
+claude
+sink
+zrc
+pwsh
+claude
+claude
+\:q
+exit
+exit
+claude
+tmux
+acsh
+ls
+ls
+neofetch
+nvim
+\:q
+nvim
+caffeinate -d
+claude
+brew update
+brew upgrade
+asdf
+pwsh
+acsh
+claude
+nvim
+tmux
+claude
+acsh
+acsh
+acsh
+cafffeinate -d
+git status
+cdpw
+git status
+brew install --cask jordanbaird-ice
+brew install --cask hiddenbar
+ls
+nvi
+brew install helix
+brew upgrade
+helix
+helix
+hx
+hx
+hx -tutor
+hx --tutor
+hx --tutor
+curl -fsSL https://pi.dev/install.sh | sh
+curl -fsSL https://pi.dev/install.sh | sh
+cdot
+pi
+pi
+pi
+pi
+pi
+pi
+cdpw
+pi
+pi -p how do i see a list of all the sessions i've created in pi\
+\
+
+pi -p "how do i see a list of all the sessions i've created in pi"
+pi
+pi
+cdot
+pi
+acsh
+acsh
+pi --attach
+pi --resume
+cdp2
+cdpw
+pi --resume
+pi
+acsh
+sink
+pi
+pi
+cdot
+pi
+acsh
+pwsh
+acsh
+cd ~/Downloads
+ls
+pi
+cdpw
+clpw
+pi
+pi --resume
+helix
+hx
+hx --tutor
+hx --tutor
+acsh
+pwsh
+pi
+pipw
+pi
+pi
+pipw
+pi
+pipw
+pipw
+pidot
+acsh
+pwsh
+hx
+pidot
+hx
+pwsh
+cdobs
+cdob
+ls
+cd ~/neonoted
+pi
+hx
+cdpw
+hx
+achs
+acsh
+acsh
+cdpw
+acsh
+pwsh
+pi
+acsh
+acsh
+acsh
+acsh
+ach
+acsh
+acsh
+achs
+acsh
+acsh
+acsh
+pwsh
+   # 1. deps + passwordless ssh (the script uses BatchMode, so ssh can't prompt for a password)\
+   brew install pngpaste\
+   ssh-copy-id anzlechavez@sdl0-robot-serpens   # skip if `ssh anzlechavez@sdl0-robot-serpens true` already works without a prompt\
+\
+   # 2. dotfiles at ~/.config (the plist runs ~/.config/tmux/mac-clipboard-sync.sh)\
+   ls ~/.config/tmux/mac-clipboard-sync.sh || ~/dotfiles/dotfiles-sync.sh link\
+   chmod +x ~/.config/tmux/mac-clipboard-sync.sh\
+\
+   # 3. install + start the launchd agent\
+   cp ~/.config/tmux/mac-clipboard-sync.plist ~/Library/LaunchAgents/\
+   launchctl load ~/Library/LaunchAgents/mac-clipboard-sync.plist
+brew install pngpaste
+ssh-copy-id anzlechavez@sdl0-robot-serpens
+ssh anzlechavez@sdl0-robot-serpens true
+ls ~/.config/tmux/mac-clipboard-sync.sh || ~/dotfiles/dotfiles-sync.sh link
+chmod +x ~/.config/tmux/mac-clipboard-sync.sh
+ cp ~/.config/tmux/mac-clipboard-sync.plist ~/Library/LaunchAgents/
+ launchctl load ~/Library/LaunchAgents/mac-clipboard-sync.plist
+pi
+pidot
+pidot
+cd ~/neonoted
+ls
+cd SDL0
+ls
+grep
+grep -h
+grep --help
+man grep
+man fgrep
+grep -r "*.html"
+ls
+cd Powder\ Research
+ls
+\:q
+ls -la
+cd ..
+lc
+kls
+ls
+ls
+cd attachments
+ls
+cd ..
+ls
+cd Runs
+ls
+cd ..
+ls
+cd Docs\ Examples
+ls
+\:q
+cd Te
+cd ../Testing
+ls
+acsh
+ls
+achs
+acsh
+aschs
+acs
+acsh
+pwsh
+pidot
+piob
+piob --resume
+piob
+cd ~
+pi
+pi
+pidot
+ink
+sink
+rm -rf ~/dotfiles/obsidian-vault/plugins/block-drag
+sink
+pidot
+pi
+pi update
+pi
+pidot
+pipw
+pwsh
+acsh
+acsh
+acsh
+pi update
+pi
+caffeinate 0d
+caffeinate 0d\\-d
+caffeinate -d
+sink
+pi update
+snk
+sink
+pi update --extensions
+acsh
+\:q
+exit
+caffeinate -d
+exit
+acsh
+pi
+cd ~
+pi -p
+pi -h
+pi man
+pi
+sink
+pi
+pwsh
+pwsh
+pictx
+cd ~/Development/contexts
+ls
+pi
+acsh
+acsh
+pwsh
+moviebox-tui
+brew tap mesamirh/moviebox-tui https://github.com/mesamirh/MovieBox-Tui\
+brew install moviebox-tui
+brew trust mesamirh/moviebox-tui
+brew tap mesamirh/moviebox-tui https://github.com/mesamirh/MovieBox-Tui\
+brew install moviebox-tui
+acsh
+pwsh
+moviebox-tui
+acsh
+acsh
+acsh
+acsh
+acs
+acsh
+acsh
+acsh
+pwsh
+ls
+ach
+acsh
+acsh
+pwsh
+acsh
+killall NotificationCenter
+killall ControlCenter
+killall ControlCenter
+killall NotificationCenter
+pi
+acsh
+acsh
+acsh
+claude
+acsh
+acsh
+acsh
+claude
+pwsh
+hx
+cdpw
+hx
+sink
+pidot
+sin
+sink
+cargo install yazi
+brew install yazi ffmpeg-full sevenzip jq poppler fd ripgrep fzf zoxide resvg imagemagick-full font-symbols-only-nerd-font\
+brew link ffmpeg-full imagemagick-full -f --overwrite
+yazi
+cdpw
+yazi
+git pull
+achs
+acsh
+acsh
+acsh
+ssh anzlechavez@sdl0-robot-serpens
+acsh
+acsh
+claude
+acsh
+\:q
+acsh
+acsh
+pi
+pi update
+pi update --extensions
+pi
+acsh
+acsh
+pwsh
+pwsh
+cdpw
+yazi
+claude
+killall dock
+killall Dock
+achs
+acsh
+ls
+sink
+sink
+ls
+exec zsh
+pipw
+pidot
+ls
+ls
+accsh
+acsh
+acsh
+sink
+   ln -s ~/dotfiles/iterm2/DynamicProfiles/Powder.json \\
+     ~/Library/Application\ Support/iTerm2/DynamicProfiles/Powder.json
+   ln -s ~/dotfiles/iterm2/DynamicProfiles/Powder.json
+   ln -s ~/dotfiles/iterm2/DynamicProfiles/Powder.json \\
+     ~/Library/Application\ Support/iTerm2/DynamicProfiles/Powder.json
+pidot
+pidot
+pidot
+pidot
+cat ~/dotfiles/zsh/.zshrc
+ssh neoaces@sdl0-robot-adam
+ssh sdl0-robot-adam
+ssh -t neoaces@sdl0-robot-adam
+ssh -t neoaces@sdl0-robot-adam
+ssh -t neoaces@sdl0-robot-adam
+ssh -t neoaces@sdl0-robot-adam
+ssh -t sdl0-robot-adam
+pwsh
+ssh sdl0-robot-addam
+ssh sdl0-robot-adam
+ssh sdl0-robot-adam@ac
+ssh sdl0-robot-adam@ac
+pwsh
+ssh-copy-id neoaces@sdl0-robot-adam
+ssh neoaces@sdl0-robot-adam
+acsh
+acsh
+acsh
+claude
+pidot
+sink
+sink
+srs
+pdsh
+acsh
+acsh
+ssh -h
+man ssh
+ssh ac@sdl0-robot-adam
+acsh
+tailscale serve3
+acsh
+adsh
+pi --resume
+pipw
+pidort
+pidot
+adsh
+ads
+asdsh
+adsh
+adsh
+ach
+adsh
+adsh
+claude
+pidot
+pi
+acs
+adsh
+adsh
+acsh
+adsh
+adsh
+adsh
+adsh
+ssh neoaces@neowin
+nwsh
+srs
+nwsh
+nwsh
+nwsh
+nwsh
+pidot
+pi --session 01a2162b-cc6d-714e-9bc2-cce83c1e609b
+adsh
+adsh
+ads
+adsh
+adsh
+pi
+pi
+adsh
+adsh
+adsh
+adsh
+pi
+caffeinate -d
+moviebox-tui
+adsh
+caffeinate -d
+cd ~/Downloads && curl https://recho.atzkey.workers.dev/download/0.10.1/HIFIEC90.IMG --output HIFIEC90.IMG && sha256sum HIFIEC90.IMG
+cd ~/Downloads && curl https://recho.atzkey.workers.dev/download/0.10.1/HIFIEC90.IMG --output HIFIEC90.IMG && sha256sum HIFIEC90.IMG
+cd '/Users/neoaces/Soulseek Downloads/complete'
+claude
+cd '/Users/neoaces/Soulseek Downloads/complete'
+claude
+adsh
+adsh
+cd /Library/Audio/Plug-Ins/VST3
+sudo pi
+ssh -N -L 19432:localhost:19432 neoaces@sdl0-robot-adam
+adsh
+adsh
+cd ~/Soulseek\ Downloads/complete
+pi
+cd '/Users/neoaces/Library/CloudStorage/GoogleDrive-anzlemchavez@gmail.com/My Drive/NEORACK âƒ¸ƒ¦'
+ls
+mv 32\ -\ Watchlar.flac _singles/Watchlar.flac
+ls
+pipw
+pi
+pi
+agy
+caffeinate -d
+curl -fsSL https://canirun.ai/runai/install.sh | bash
+source /Users/neoaces/.config/zsh/.zshrc
+runai run mellum-2.1-12b-a2.5b
+pnpm
+source /Users/neoaces/.config/zsh/.zshrc
+curl -fsSL https://canirun.ai/runai/install.sh | bash
+runai
+curl -fsSL https://bun.com/install | bash
+exec /bin/zsh
+bun
+bun
+adsh
+pi
+pi --resume
+curl -fsSL https://antigravity.google/cli/install.sh | bash
+agy
+agi
+agy
+runai
+bun
+curl -fsSL https://bun.com/install | bash
+bun
+srs
+bun
+exec /bin/zsh
+bun
+pi
+srs
+bun
+runai
+runai
+runai --help
+runai 
+runai run mellum-2.1-12b-a2.5b
+pi
+caffeinate -d
+ls
+cd Development
+pi
+agy
+cd /Library/Google/
+ls
+cd ../..
+ls
+cd '/Users/neoaces/Library/CloudStorage/GoogleDrive-anzlemchavez@gmail.com/My Drive/NEORACK âƒ¸ƒ¦'
+ls
+pi
+agy
+pi
+cd ~/De
+cd ~/Development
+ls
+agy
+cd      
+cd '/Users/neoaces/Library/CloudStorage/GoogleDrive-anzlemchavez@gmail.com/My Drive/NEORACK âƒ¸ƒ¦'
+pi
+cd '/Users/neoaces/Library/CloudStorage/GoogleDrive-anzlemchavez@gmail.com/My Drive/NEORACK âƒ¸ƒ¦'
+pi --resume
+cd Development
+git clone git@github.com:neoaces/neocmc.git
+cd neocmc
+ls
+hx
+hx
+nv
+curl -LsSf https://astral.sh/uv/install.sh | sh
+uv init .
+git status
+cd src
+ls
+ls -la
+./neocmc
+cd neocmc
+ls
+cd ../..
+ls
+rm main.py
+git status
+git add .
+git commit -m "Initial commit"
+cd src/neocmc
+ls
+cat __init__.py
+nv
+nv
+hx
+hx
+agy
+cd ~/Development/
+ls
+cd neocmc
+ls
+agy
+uv add gymnasium
+uv sync
+agy
+cd ~
+agy
+cd ~/Development/neocmc
+ls
+hx
+tmux
+cd ~/Development/neocmc
+ls
+hx
+tmux
+ls /dev/tty.usbmodem*
+ls /dev/tty.usbmodem*
+screen /dev/tty.usbmodemSN234567892 115200
+ssh user@192.168.10.100
+ssh ac@192.168.10.100
+sudo nmap -sn 192.168.1.0/24
+ssh 192.168.10.100
+ping 192.168.10.100
+dns-sd -B _ssh._tcp
+acsh
+screen -r 96190
+udo tcpdump -i en7 -n -c 30 not ip6
+sudo tcpdump -i en7 -n -c 30 not ip6
+claude
+ssh user@192.168.55.1
+adsh
+adsh
+adsh
+adsh
+adhs
+adsh
+uv add torch
+uv run neocmc
+agy
+agy
+pi
+agy
+cd ..
+agy
+cd ~/Documents
+pi
+pii
+pi
+pi
+sink
+sink
+pi
+sink
+sink
+pi
+cd ~/Development/neocmc
+ls
+hx
+tmux
+pi
+pi
+pi update
+pi update --extensions
+pi
+pi
+hx
+hx
+agy
+ls
+uv run
+uv run neocmc
+cd src
+ls
+ls
+cd neocmc
+ls
+cd ../..
+ls
+agy
+uv run neocmc
+uv run neocmc
+uv run neocmc
+uv add pygame
+uv run neocmc
+uv run neocmc
+uv add matplotlib
+uv run neocmc
+why is helix showing that it can't see the matplotlib import
+agy
+pidot
+sink
+hx
+hx
+ls -la
+hx
+sudo sysctl iogpu.wired_limit_mb=12288
+pi -ne --model ollama/qwen3.5:9b
+pi -ne --model ollama/qwen3.5:9b
+pi -ne --model ollama/qwen3.5:9b
+adsh
+adsh
+pi -ne --model llamacpp/lfm2.5-24b-a2b-qad-q2_k_l
+ llama serve --port 9931 --models-dir ~/.runai/models --models-max 1 \\
+     -c 32768 -np 1 -ngl 99 -fa on -b 2048 -ub 2048 \\
+     --cache-reuse 256 --ctx-checkpoints 32 --cache-ram 2048
+llama serve --port 9931 --models-dir ~/.runai/models --models-max 1 \\
+     -c 65536 -ctk q8_0 -ctv q8_0 -np 1 -ngl 99 -fa on -b 2048 -ub 2048 \\
+     --cache-reuse 256 --ctx-checkpoints 32 --cache-ram 2048
+pi -ne --model llamacpp/lfm2.5-24b-a2b-qad-q2_k_l
+pi -ne -ns --model llamacpp/mellum-2.1-12b-a2.5b
+pi -ne -ns --model llamacpp/mellum-2.1-12b-a2.5b-q4_k_m
+llama serve --port 9931 --models-dir ~/.runai/models --models-max 1 \\
+     -c 65536 -ctk q8_0 -ctv q8_0 -np 1 -ngl 99 -fa on -b 2048 -ub 2048 \\
+     --cache-reuse 256 --ctx-checkpoints 32 --cache-ram 2048
+pim
+uv sync
+lazygit
+hx
+ls
+cd ..
+ls
+cd neocmc
+uv run neocmc
+hx
+hx
+hx
+caffeinate -d
+ls -la
+mv app.py ./src/app.py
+cd src
+ls
+mv app.py neocmc/app.py
+uv run neocmc
+cd ../..
+cd neocmc
+uv sync
+uv add gymnasium
+uv run neocmc
+gymnasium[classic_control]uv add 
+uv add gymnasium[classic_control]
+uv add pygame
+uv run neocmc
+uv run neocmc
+lazygit
+brew install lazygit
+lazygit
+pim
+pi
+lazygit
+pi
+pi
+pim
+lazygit
+lazygit
+hx
+tmux
+srs
+llm
+tmux
+hx
+tmux
+srs
+llm
+tmux
+hx
+ls -la
+2hx
+hx
+pim
+llm
+cd ./Development
+ls
+cd neocmc
+ls
+hx
+yazi
+pidot
+yazi
+pidot
+yazi
+cd ~/Development/neocmc
+ls
+hx
+yazi
+cd src/neocmc
+yazi
+cd ~/Development/cm
+cd ~/Development/neocmc
+ls
+uv sync
+uv run neocmc
+adsh
+asdh
+adsh
+tmux
+adsh
+cd ~/Google\ Drive/My\ Drive/NEORACK\ âƒ¸ƒ¦
+ghostty
+pi
+tmux
+agy
+agy
+agy
+agu
+agy
+/Users/neoaces/.optmem/memo ; exit;

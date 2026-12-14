@@ -90,6 +90,22 @@ else
 fi
 alias nv="nvim ."
 alias aider-oss="/home/neoaces/Development/ai/aider.sh"   # aider + local gpt-oss:20b via Ollama
+# Local LLMs: `llm` serves ~/.runai/models on :9931; `pim`/`pimm` run pi with ponytail + repo-map + OptMem on Mellum (32k / 64k)
+llm() {
+  llama serve --port 9931 --models-dir ~/.runai/models --models-max 1 \
+    -c 65536 -ctk q8_0 -ctv q8_0 -np 1 -ngl 99 -fa on -b 2048 -ub 2048 \
+    --cache-reuse 256 --ctx-checkpoints 32 --cache-ram 2048 "$@"
+}
+_pim_run() {
+  local provider=$1; shift
+  local p=~/.pi/agent/npm/node_modules/@dietrichgebert/ponytail
+  local r=~/.pi/agent/git/github.com/PurpleMyst/pi-repo-map
+  pi -ne -ns -e $p/pi-extension/index.js -e $r/index.ts --skill $p/skills \
+    --append-system-prompt ~/.config/pi/optmem.md \
+    --model $provider/mellum-2.1-12b-a2.5b-q4_k_m "$@"
+}
+pim()  { _pim_run llamacpp-32k "$@"; }
+pimm() { _pim_run llamacpp "$@"; }
 google() {
   local query="${*// /+}"
   open "https://www.google.com/search?q=${query}"

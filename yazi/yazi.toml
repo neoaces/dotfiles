@@ -5,4 +5,4 @@ prepend_fetchers = [
 ]
 
 [opener]
-edit = [{ run = 'nvim "$@"', block = true, for = "unix" }]
+edit = [{ run = 'hx %s', desc = "helix", block = true, for = "unix" }]

@@ -53,8 +53,8 @@ config.window_decorations = "RESIZE"
 config.hide_tab_bar_if_only_one_tab = true
 config.use_fancy_tab_bar = false
 config.window_padding = {
-  left = 6,
-  right = 6,
+  left = 14,
+  right = 14,
   top = 6,
   bottom = 6,
 }

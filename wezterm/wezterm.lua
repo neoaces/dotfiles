@@ -10,37 +10,42 @@ end
 config.font = wezterm.font("BlexMono Nerd Font Mono", { weight = 450 })
 config.font_size = 11.0
 
--- Color scheme: Dark+ (matches Windows Terminal Ubuntu profile)
+-- Color scheme: Powder (matches ghostty/themes/Powder & alacritty.toml)
 config.colors = {
-  foreground = "#cccccc",
-  background = "#1e1e1e",
-  cursor_bg = "#808080",
-  cursor_border = "#808080",
-  cursor_fg = "#1e1e1e",
-  selection_bg = "#ffffff",
-  selection_fg = "#1e1e1e",
+  foreground = "#cfd3dd",
+  background = "#0c1010",
+  cursor_bg = "#6b97f2",
+  cursor_border = "#6b97f2",
+  cursor_fg = "#0c1010",
+  selection_bg = "#1a302d",
+  selection_fg = "#dde1ea",
 
   ansi = {
-    "#000000", -- black
-    "#cd3131", -- red
-    "#0dbc79", -- green
-    "#e5e510", -- yellow
-    "#2472c8", -- blue
-    "#bc3fbc", -- purple
-    "#11a8cd", -- cyan
-    "#e5e5e5", -- white
+    "#1a1b21", -- black
+    "#fb7185", -- red
+    "#a3e635", -- green
+    "#fbbf24", -- yellow
+    "#6b97f2", -- blue
+    "#a78bfa", -- magenta
+    "#2dd4bf", -- cyan
+    "#b6bac8", -- white
   },
   brights = {
-    "#666666", -- brightBlack
-    "#f14c4c", -- brightRed
-    "#23d18b", -- brightGreen
-    "#f5f543", -- brightYellow
-    "#3b8eea", -- brightBlue
-    "#d670d6", -- brightPurple
-    "#29b8db", -- brightCyan
-    "#e5e5e5", -- brightWhite
+    "#5d6070", -- brightBlack
+    "#fda4af", -- brightRed
+    "#bef264", -- brightGreen
+    "#fcd34d", -- brightYellow
+    "#9dbbf7", -- brightBlue
+    "#c4b5fd", -- brightMagenta
+    "#5eead4", -- brightCyan
+    "#dde1ea", -- brightWhite
   },
 }
+
+-- Transparency and blur
+config.window_background_opacity = 0.85
+config.win32_system_backdrop = "Acrylic"
+config.macos_window_background_blur = 20
 
 -- Borderless window ("RESIZE" removes title bar/chrome while keeping edge resize;
 -- switch to "NONE" to also remove the thin 1px Windows resize border)
